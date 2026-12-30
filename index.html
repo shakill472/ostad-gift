@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOROUZI.exe | نسخه ویژه تولد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-grid"></div>
+
+    <header class="top-bar">
+        <div class="logo">NOROUZI<span>.exe</span></div>
+        <div class="status">
+            <span class="status-dot"></span>
+            سیستم فعال است
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- صفحه آغازین -->
+        <section class="hero">
+
+            <div class="terminal">
+                <div class="terminal-header">
+                    <div class="circles">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>پنجره فرمان محرمانه</span>
+                </div>
+
+                <div class="terminal-body">
+                    <p class="terminal-line" id="line1"></p>
+                    <p class="terminal-line" id="line2"></p>
+                    <p class="terminal-line" id="line3"></p>
+                    <p class="terminal-line" id="line4"></p>
+                    <p class="terminal-line success" id="line5"></p>
+                </div>
+            </div>
+
+            <h1>به پروژه ویژه خوش آمدید!</h1>
+
+            <p class="hero-description">
+                یک پرونده محرمانه برای یکی از تأثیرگذارترین
+                آدم‌های دنیای کد و برنامه‌نویسی!
+            </p>
+
+            <button id="startButton" class="main-button">
+                باز کردن پرونده استاد
+            </button>
+
+        </section>
+
+        <!-- اطلاعات استاد -->
+        <section id="profile" class="profile hidden">
+
+            <div class="section-tag">پرونده شماره ۰۰۱</div>
+
+            <h2>مشخصات فرد موردنظر</h2>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <span>نام و نام خانوادگی</span>
+                    <strong>استاد سعید نوروزی</strong>
+                </div>
+
+                <div class="info-card">
+                    <span>زبان محبوب کلاس</span>
+                    <strong>Python</strong>
+                </div>
+
+                <div class="info-card">
+                    <span>حوزه تخصصی</span>
+                    <strong>برنامه‌نویسی</strong>
+                </div>
+
+                <div class="info-card">
+                    <span>سطح صبر در برابر خطاها</span>
+                    <strong>نامشخص! 😂</strong>
+                </div>
+
+            </div>
+
+            <!-- گزارش باگ -->
+            <div class="bug-box">
+                <div class="section-tag">گزارش بررسی سیستم</div>
+
+                <h2>نتایج بررسی استاد</h2>
+
+                <div class="bug-item">
+                    <span>مهارت در برنامه‌نویسی</span>
+                    <strong class="green">بیش از حد مجاز</strong>
+                </div>
+
+                <div class="bug-item">
+                    <span>توانایی پیدا کردن باگ</span>
+                    <strong class="green">حرفه‌ای</strong>
+                </div>
+
+                <div class="bug-item">
+                    <span>تحمل سؤال‌های تکراری</span>
+                    <strong class="yellow">نیازمند بررسی بیشتر</strong>
+                </div>
+
+                <div class="bug-item">
+                    <span>علاقه به جادی</span>
+                    <strong class="green">تأیید شد!</strong>
+                </div>
+
+                <div class="bug-item">
+                    <span>تعداد شاگردهای قدردان</span>
+                    <strong class="green">در حال افزایش...</strong>
+                </div>
+            </div>
+
+            <!-- پیام برنامه‌نویسی -->
+            <div class="code-box">
+                <div class="section-tag">یک دستور مهم</div>
+
+                <div class="code-content">
+                    <p>استاد = "سعید نوروزی"</p>
+                    <p>مهارت = "برنامه‌نویسی"</p>
+                    <p>احترام = "بی‌نهایت"</p>
+                    <p>قدردانی = "همیشگی"</p>
+                    <p class="code-last">print("بهترین‌ها برای استاد!")</p>
+                </div>
+            </div>
+
+            <!-- بخش تولد -->
+            <div class="birthday-box">
+
+                <div class="birthday-icon">🎂</div>
+
+                <div class="section-tag">ماموریت ویژه فعال شد</div>
+
+                <h2>تولدت مبارک استاد نوروزی!</h2>
+
+                <p>
+                    امروز تنها روزی است که اجازه داریم
+                    به جای رفع باگ‌های کد،
+                    باگ‌های شمع‌های کیک را بررسی کنیم! 😂
+                </p>
+
+                <div class="birthday-code">
+                    <p>birthday = "Saeed Norouzi"</p>
+                    <p>gift = "Respect + Appreciation"</p>
+                    <p>print("تولدت مبارک استاد!")</p>
+                </div>
+
+                <button id="birthdayButton" class="birthday-button">
+                    اجرای پروتکل تولد 🎉
+                </button>
+
+                <div id="birthdayMessage" class="birthday-message hidden">
+                    <h3>🎉 تبریک! 🎉</h3>
+                    <p>
+                        امیدواریم سال جدید زندگی‌تون پر از
+                        موفقیت، آرامش، اتفاق‌های خوب و پروژه‌های بدون باگ باشه!
+                    </p>
+                    <p class="signature">از طرف کلاس برنامه‌نویسی ❤️</p>
+                </div>
+
+            </div>
+
+            <!-- پیام نهایی -->
+            <div class="final-box">
+
+                <div class="section-tag">پیام نهایی سیستم</div>
+
+                <h2>یک پیام از طرف شاگردها</h2>
+
+                <p>
+                    شاید ما هنوز درگیر پیدا کردن نقطه‌ویرگول‌ها،
+                    فراموش کردن پرانتزها و جنگیدن با خطاهای عجیب باشیم؛
+                    اما چیزی که از شما یاد گرفتیم فقط کدنویسی نیست.
+                </p>
+
+                <p>
+                    ممنون که دانش‌تون رو با ما به اشتراک می‌ذارید،
+                    برای یادگیری‌مون وقت می‌ذارید و مسیر برنامه‌نویسی
+                    رو برامون جذاب‌تر می‌کنید.
+                </p>
+
+                <h3>تولدت مبارک، استاد! 💚</h3>
+
+                <div class="final-signature">
+                    با احترام و کلی آرزوی خوب<br>
+                    از طرف کلاس برنامه‌نویسی
+                </div>
+
+            </div>
+
+            <footer>
+                <p>NOROUZI.exe</p>
+                <p>ساخته‌شده با کد، خلاقیت و قدردانی 💚</p>
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
